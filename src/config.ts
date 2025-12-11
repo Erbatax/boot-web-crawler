@@ -1,0 +1,3 @@
+
+export const DEFAULT_CONCURRENCY_LIMIT = 5
+export const DEFAULT_MAX_PAGES = 100
